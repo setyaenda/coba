@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website setya</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111c35;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #0f172a, #164e63);
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 14px 30px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-4px);
+        }
+
+        /* Tentang */
+        .about {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #38bdf8;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        /* Card */
+        .services {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            margin-bottom: 35px;
+            color: #38bdf8;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 35px 20px;
+            border-radius: 15px;
+            transition: 0.3s;
+            border: 1px solid #334155;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #38bdf8;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background: #111c35;
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Website Setya</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#services">Layanan</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Selamat Datang di <span>Website setya ganteng</span></h1>
+
+        <p>
+            Belajar teknologi dan dunia digital.
+            Buat ide kreatif menjadi sebuah karya
+            melalui website modern dan menarik.
+        </p>
+
+        <a href="#about" class="btn">Mulai Sekarang</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Tentang Kami</h2>
+
+        <p>
+            Website ini dibuat menggunakan HTML,
+            CSS, dan JavaScript. Dengan desain modern,
+            sederhana, dan mudah digunakan.
+        </p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Layanan Kami</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>🌐 Web Design</h3>
+                <p>Membuat tampilan website yang menarik dan modern.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Programming</h3>
+                <p>Belajar membuat program menggunakan bahasa coding.</p>
+            </div>
+
+            <div class="card">
+                <h3>📡 Networking</h3>
+                <p>Mempelajari jaringan komputer dan teknologi internet.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Website Setya | Dibuat dengan HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
